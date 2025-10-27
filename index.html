@@ -1,0 +1,81 @@
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Plataforma ONG - Início</title>
+  <meta name="description" content="Plataforma de gestão e engajamento para ONGs — projetos, voluntariado e captação de recursos.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Ir para o conteúdo</a>
+  <div class="container" role="document">
+    <header class="header" role="banner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">NG</div>
+        <div>
+          <div class="site-title">Plataforma ONG</div>
+          <div class="muted">Conectando pessoas, ampliando impacto</div>
+        </div>
+      </div>
+      <nav role="navigation" aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html" data-href="index.html">Início</a></li>
+          <li><a href="projetos.html" data-href="projetos.html">Projetos</a></li>
+          <li><a href="cadastro.html" data-href="cadastro.html">Cadastro</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div>
+          <h1 id="hero-title">Uma plataforma completa para ONGs</h1>
+          <p class="lead">Gerencie projetos, engaje voluntários e capte recursos com transparência — tudo num só lugar.</p>
+          <p><a class="btn btn-primary" href="projetos.html">Conheça os projetos</a> <a class="btn btn-ghost" href="cadastro.html">Quero me cadastrar</a></p>
+
+          <div class="grid" aria-label="Destaques">
+            <article class="card" aria-labelledby="card-1-title">
+              <h3 id="card-1-title">Transparência financeira</h3>
+              <p>Relatórios claros e atualizados para aumentar confiança dos doadores.</p>
+              <div class="kv">
+                <label>Meta desta campanha</label>
+                <div class="progress" data-progress="72"><i></i></div>
+              </div>
+            </article>
+
+            <article class="card" aria-labelledby="card-2-title">
+              <h3 id="card-2-title">Portal de voluntariado</h3>
+              <p>Oportunidades organizadas por localidade, habilidades e disponibilidade.</p>
+            </article>
+          </div>
+        </div>
+
+        <aside class="hero-visual" aria-hidden="false">
+          <img src="https://img.freepik.com/fotos-gratis/amigos-latinos-a-sair_23-2151139417.jpg" alt="Pessoas conversando em ambiente informal" style="width:100%;height:100%;object-fit:cover;display:block">
+        </aside>
+      </section>
+
+      <section aria-labelledby="about-title" class="card">
+        <h2 id="about-title">Sobre a plataforma</h2>
+        <p>Desenvolvida com foco em responsividade, acessibilidade (WCAG 2.1 AA) e boas práticas de SEO. Ideal para ONGs que precisam de presença digital profissional com baixo custo.</p>
+      </section>
+
+      <section aria-labelledby="contact-title" class="card">
+        <h2 id="contact-title">Contato</h2>
+        <p>Email: contato@plataforma-ong.org | Telefone: (11) 99999-9999</p>
+        <p>Endereço: Rua Exemplo, 123 — Cidade, Estado</p>
+      </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <div>© <span id="year"></span> Plataforma ONG — Todos os direitos reservados.</div>
+      <div>Projeto pedagógico — entrega: Fundamentos e Estruturação (HTML5)</div>
+    </footer>
+  </div>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+  <script src="js/main.js"></script>
+</body>
+</html>
